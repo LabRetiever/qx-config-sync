@@ -156,23 +156,15 @@ filter_remote:
     source: "blackmatrix7" # 内置源简写
     policy: "us-node"
     tag: "TikTok"
-  - name: "Gemini"
-    source: "blackmatrix7" # 内置源简写
-    policy: "us-node"
-    tag: "Gemini"
   - name: "Binance"
     source: "blackmatrix7"
     policy: "hk-node"
     tag: "Binance"
-  # AI 单项分流 (blackmatrix7 上游订阅, 每日云端更新, 替代 Ai-All-In-One)
-  - name: "OpenAI"
-    source: "blackmatrix7"
+  # AI 合集分流 (VPSDance/ai-proxy-rules 上游订阅, 每日云端更新)
+  - name: "AI-Global"
+    url: "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/quantumult-x/global.list"
     policy: "us-node"
-    tag: "OpenAI"
-  - name: "Claude"
-    source: "blackmatrix7"
-    policy: "us-node"
-    tag: "Claude"
+    tag: "AI合集"
   # Cloudflare 强制直连
   - name: "Cloudflare"
     source: "blackmatrix7"
