@@ -19,7 +19,7 @@ if not (sub or passphrase or p12):
 text = open(CONF, encoding="utf-8").read()
 
 if sub and sub not in text:
-    line = f"{sub}, tag=我的订阅, update-interval=86400, opt-parser=true, enabled=true\n"
+    line = f"{sub}, tag=我的订阅, update-interval=21600, opt-parser=true, enabled=true\n"
     text = re.sub(r"(\[server_remote\]\n)", r"\1" + line, text, count=1)
     print("Subscription injected into [server_remote].")
 
