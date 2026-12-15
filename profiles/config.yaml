@@ -36,6 +36,18 @@ patches:
   filter_local:
      keywords: ["github"]
 
+  # 4. 清除底包自带的免费临时订阅 (下面 server_remote 里以 enabled=false 保留, 不删除)
+  server_remote:
+    keywords: ["临时使用"]
+
+  # 5. 删除底包的 Ai-All-In-One 合集 (改用 blackmatrix7 的 OpenAI / Claude 单项订阅)
+  filter_remote:
+    keywords: ["Ai-All-In-One"]
+
+  # 6. 删除底包的哔哩广告净化 Lite (与奶思合集重复且更新旧)
+  rewrite_remote:
+    keywords: ["哔哩广告净化Lite"]
+
 # ------------------------------------------------------------------------------
 # [通用] 全局设置 (General)
 # ------------------------------------------------------------------------------
@@ -90,6 +102,8 @@ policy:
 server_remote:
 # 注意: 本仓库是公开的, 不要把带 token 的机场订阅写在这里提交, 订阅在 QX / Sub-Store 里填。
 # - "https://我的机场.com, tag=机场, enabled=true"
+  # 底包自带免费临时订阅: 已关闭 (enabled=false), 需要时改 true 即可, 不要长期使用
+  - "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml#delreg=.*&rename=@tg%40ddgksf2021-+@num-$index7, tag=🐟临时使用, update-interval=3600, opt-parser=true, enabled=false"
 
 # ------------------------------------------------------------------------------
 # [规则] 分流规则 (Filter)
@@ -150,6 +164,20 @@ filter_remote:
     source: "blackmatrix7"
     policy: "hk-node"
     tag: "Binance"
+  # AI 单项分流 (blackmatrix7 上游订阅, 每日云端更新, 替代 Ai-All-In-One)
+  - name: "OpenAI"
+    source: "blackmatrix7"
+    policy: "us-node"
+    tag: "OpenAI"
+  - name: "Claude"
+    source: "blackmatrix7"
+    policy: "us-node"
+    tag: "Claude"
+  # Cloudflare 强制直连
+  - name: "Cloudflare"
+    source: "blackmatrix7"
+    policy: "direct"
+    tag: "Cloudflare直连"
 
 # ------------------------------------------------------------------------------
 # [修改] 重写 (Rewrite)
