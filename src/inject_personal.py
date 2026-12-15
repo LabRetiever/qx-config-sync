@@ -1,7 +1,7 @@
 """Inject personal subscription + MITM cert from secrets into the built config,
 then push the result to a secret Gist. Skips gracefully if secrets are absent.
 Never prints secret values."""
-import json, os, re, sys, urllib.request
+import json, os, re, sys, urllib.request, urllib.error
 
 CONF = "MyQuantumultX_Local.conf"
 OUT = "MyQuantumultX_Personal.conf"
@@ -45,7 +45,15 @@ if gist_id and gist_token:
         headers={"Authorization": f"Bearer {gist_token}",
                  "Accept": "application/vnd.github+json",
                  "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        print(f"Gist updated: HTTP {resp.status}")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            print(f"Gist updated: HTTP {resp.status}")
+    except urllib.error.HTTPError as e:
+        print(f"WARNING: Gist update failed: HTTP {e.code} {e.reason}. "
+              "Check QX_GIST_TOKEN (expired/revoked?) and QX_GIST_ID secrets. "
+              "Public config build is unaffected.")
+    except Exception as e:
+        print(f"WARNING: Gist update failed: {type(e).__name__}: {e}. "
+              "Public config build is unaffected.")
 else:
     print("QX_GIST_ID / QX_GIST_TOKEN not set; personal config built locally only (not committed).")
