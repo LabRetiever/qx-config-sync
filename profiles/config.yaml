@@ -244,7 +244,7 @@ rewrite_remote:
   - "https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.snippet, tag=iOS天气解锁@NSRingo, update-interval=86400, opt-parser=true, enabled=true"
   - "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/bili_view_ad_rewrite.snippet, tag=哔哩哔哩净化@ZenmoFeiShi, update-interval=86400, opt-parser=true, enabled=true"
   - "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TB.snippet, tag=贴吧净化@ZenmoFeiShi, update-interval=86400, opt-parser=true, enabled=true"
-  - "https://raw.githubusercontent.com/cluck798/ZEEHO/main/modules/zeeho.sgmodule, tag=极核自动签到@cluck798, update-interval=86400, opt-parser=true, enabled=true"
+  - "https://raw.githubusercontent.com/cluck798/ZEEHO/main/modules/zeeho.plugin, tag=极核自动签到@cluck798, update-interval=86400, opt-parser=true, enabled=true"
 
 # ------------------------------------------------------------------------------
 # [其他] 任务与节点
