@@ -54,9 +54,9 @@ patches:
 # 这里的 Key-Value 会强制覆盖底包中的对应项
 general:
 # [强烈推荐] 强制修复 GeoIP 源 (解决 2019 年数据过时问题)
-  geoip-url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
+  geoip-url: "https://gh-proxy.com/github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
 # [可选] 修改资源解析器
-  resource_parser_url: "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js"
+  resource_parser_url: "https://gh-proxy.com/github.com/KOP-XIAO/QuantumultX/raw/master/Scripts/resource-parser.js"
 # [可选] 修改测速地址
 # server_check_url: "http://www.gstatic.com/generate_204"
 
