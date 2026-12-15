@@ -144,13 +144,13 @@ local_filters:
 # 2. 远程分流规则引用
 filter_remote:
   # 中文 Siri 强制直连 (blackmatrix7 上游, 每日云端更新; 走代理会报 something went wrong)
-  - name: "Siri"
-    source: "blackmatrix7"
+  - name: "Siri-Direct"
+    url: "https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/quantumultx/Siri-Direct.list"
     policy: "siri"
     tag: "Siri直连"
   # Apple Intelligence 云端推理 PCC 强制走美区节点 (AppleFlow 上游, 每日云端更新)
-  - name: "Apple-PCC"
-    url: "https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/quantumultx/Apple-PCC.list"
+  - name: "Apple-AI-All"
+    url: "https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/quantumultx/Apple-AI-All.list"
     policy: "pcc"
     tag: "Apple智能PCC"
   # X / Meta 固定走美区节点 (blackmatrix7 上游, 每日云端更新)
