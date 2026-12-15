@@ -54,3 +54,13 @@ jobs:
           # 如果文件有变化则提交，没变化则跳过 (防止报错)
           git diff-index --quiet HEAD || git commit -m "Auto-build config $(date +'%Y-%m-%d')"
           git push
+
+      # 6. 注入个人订阅与 MitM 证书并推送到 Secret Gist (未配置 Secret 时自动跳过)
+      - name: Inject personal config to secret Gist
+        run: python src/inject_personal.py
+        env:
+          QX_SUBSCRIPTION_URL: ${{ secrets.QX_SUBSCRIPTION_URL }}
+          QX_MITM_PASSPHRASE: ${{ secrets.QX_MITM_PASSPHRASE }}
+          QX_MITM_P12: ${{ secrets.QX_MITM_P12 }}
+          QX_GIST_ID: ${{ secrets.QX_GIST_ID }}
+          QX_GIST_TOKEN: ${{ secrets.QX_GIST_TOKEN }}
