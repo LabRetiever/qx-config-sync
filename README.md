@@ -10,7 +10,7 @@
 2. 在 Quantumult X 中打开「配置文件 → 下载」，粘贴：
 
    ```text
-   https://raw.githubusercontent.com/LabRetiever/qx-config-sync/main/MyQuantumultX_Local.conf
+   https://gh-proxy.com/https://raw.githubusercontent.com/LabRetiever/qx-config-sync/main/MyQuantumultX_Local.conf
    ```
 
 3. 添加自己的节点订阅（建议用内置的 Sub-Store 管理，浏览器打开 `sub.store`）。
