@@ -1,0 +1,42 @@
+# AppleFlow — All-in-One Apple Intelligence & Extensions (Quantumult X)
+# Homepage: https://kianuni.github.io/AppleFlow/
+
+HOST,gspe1-ssl.ls.apple.com,AppleAI // Apple 智能区域与定位准入校验（iOS 27.2+ 严禁开启 MitM）
+HOST,api-siri-prod.apple.com,AppleAI // iOS 27+ 在线 Siri AI 云端推理与编排接口
+HOST-SUFFIX,issuer.apple.com,AppleAI // PCC 盲签名令牌签发（inference / waitlist，严禁直连泄漏 CN IP）
+HOST-SUFFIX,ropes.apple.com,AppleAI // PCC ROPES 隐私推理传输网关
+HOST,mask-api.icloud.com,AppleAI // PCC / 专用代理匿名令牌签发
+HOST,mask.icloud.com,AppleAI // PCC OHTTP 盲化网关
+HOST,mask-h2.icloud.com,AppleAI // PCC OHTTP HTTP/2 回退网关
+HOST,ss-cleanup-proxy-prod.us-east-1m.app.apple.com,AppleAI // 相册高质量消除云端推理专用节点
+HOST-SUFFIX,app.apple.com,AppleAI // 相册高质量消除与生成式云端服务接口
+HOST-SUFFIX,apple-relay.apple.com,AppleAI // Apple 智能 PCC 隐私云计算中继（请勿拦截 UDP 443 / QUIC）
+HOST-SUFFIX,apple-relay.cloudflare.com,AppleAI // PCC Cloudflare OHTTP 中继
+HOST-SUFFIX,apple-relay.fastly-edge.com,AppleAI // PCC Fastly OHTTP 中继
+HOST-SUFFIX,apple-relay.akamaized.net,AppleAI // PCC Akamai OHTTP 中继
+HOST-SUFFIX,cp4.cloudflare.com,AppleAI // Apple 隐私中继辅助端点
+HOST-SUFFIX,openai.com,AppleAI // Siri ChatGPT 扩展核心接口
+HOST-SUFFIX,chatgpt.com,AppleAI // Siri ChatGPT 扩展与账户登录
+HOST-SUFFIX,chat.com,AppleAI // ChatGPT 官方短域名
+HOST-SUFFIX,sora.com,AppleAI // OpenAI Sora 视频生成服务
+HOST-SUFFIX,oaistatic.com,AppleAI // OpenAI 静态资源
+HOST-SUFFIX,oaiusercontent.com,AppleAI // ChatGPT 生图与多模态附件
+HOST-SUFFIX,oaistatsig.com,AppleAI // OpenAI 客户端特性开关校验
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,AppleAI // OpenAI Cloudflare 边缘加速
+HOST,openai-api.arkoselabs.com,AppleAI // OpenAI 安全校验
+HOST-SUFFIX,chatgpt.livekit.cloud,AppleAI // ChatGPT 高级实时语音 WebRTC 信令
+HOST-SUFFIX,host.livekit.cloud,AppleAI // ChatGPT 高级实时语音媒体节点
+HOST-SUFFIX,turn.livekit.cloud,AppleAI // ChatGPT 高级实时语音 TURN 中继
+HOST,lens.google.com,AppleAI // 视觉智能 Google Lens 识图入口
+HOST-SUFFIX,gemini.google.com,AppleAI // Google Gemini 网页与客户端
+HOST,gemini.gstatic.com,AppleAI // Google Gemini 专用静态资源
+HOST,generativelanguage.googleapis.com,AppleAI // Google Gemini 生成式 API
+HOST,proactivebackend-pa.googleapis.com,AppleAI // Google Gemini App 后端接口
+HOST,robinfrontend-pa.googleapis.com,AppleAI // Google Gemini 助手前端接口
+HOST,aistudio.google.com,AppleAI // Google AI Studio 开发台
+HOST,alkalimakersuite-pa.clients6.google.com,AppleAI // Google AI Studio 核心接口
+HOST-SUFFIX,deepmind.google,AppleAI // Google DeepMind 服务
+HOST-SUFFIX,anthropic.com,AppleAI // Claude / Xcode Intelligence 扩展
+HOST-SUFFIX,claude.ai,AppleAI // Claude AI 服务
+HOST-SUFFIX,claude.com,AppleAI // Claude 官方主域
+HOST-SUFFIX,claudeusercontent.com,AppleAI // Claude Artifacts 预览沙盒与附件渲染
