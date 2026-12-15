@@ -42,9 +42,9 @@ patches:
 # 这里的 Key-Value 会强制覆盖底包中的对应项
 general:
 # [强烈推荐] 强制修复 GeoIP 源 (解决 2019 年数据过时问题)
-# geoip-url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
+  geoip-url: "https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb"
 # [可选] 修改资源解析器
-# resource_parser_url: "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js"
+  resource_parser_url: "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js"
 # [可选] 修改测速地址
 # server_check_url: "http://www.gstatic.com/generate_204"
 
@@ -88,6 +88,7 @@ policy:
   - "url-latency-benchmark=自动选择, server-tag-regex=.*, check-interval=900, tolerance=20, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
 
 server_remote:
+# 注意: 本仓库是公开的, 不要把带 token 的机场订阅写在这里提交, 订阅在 QX / Sub-Store 里填。
 # - "https://我的机场.com, tag=机场, enabled=true"
 
 # ------------------------------------------------------------------------------
@@ -109,6 +110,34 @@ local_filters:
 
 # 2. 远程分流规则引用
 filter_remote:
+  # 中文 Siri 强制直连 (blackmatrix7 上游, 每日云端更新; 走代理会报 something went wrong)
+  - name: "Siri"
+    source: "blackmatrix7"
+    policy: "direct"
+    tag: "Siri直连"
+  # Apple Intelligence 云端推理 PCC 强制走美区节点 (AppleFlow 上游, 每日云端更新)
+  - name: "Apple-PCC"
+    url: "https://raw.githubusercontent.com/Kianuni/AppleFlow/main/rules/quantumultx/Apple-PCC.list"
+    policy: "us-node"
+    tag: "Apple智能PCC"
+  # X / Meta 固定走美区节点 (blackmatrix7 上游, 每日云端更新)
+  - name: "Twitter"
+    source: "blackmatrix7"
+    policy: "us-node"
+    tag: "X"
+  - name: "Facebook"
+    source: "blackmatrix7"
+    policy: "us-node"
+    tag: "Meta"
+  # 谷歌走全球加速, 微软直连为主
+  - name: "Google"
+    source: "blackmatrix7"
+    policy: "全球加速"
+    tag: "Google"
+  - name: "Microsoft"
+    source: "blackmatrix7"
+    policy: "direct"
+    tag: "Microsoft"
   - name: "TikTok"
     source: "blackmatrix7" # 内置源简写
     policy: "us-node"
@@ -136,6 +165,7 @@ rewrite_local:
 # ------------------------------------------------------------------------------
 rewrite_remote:
   - "https://limbopro.com/Adblock4limbo.conf, tag=毒奶特供(去网页广告计划), enabled=true"
+  - "https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet, tag=奶思去广告(约730款App开屏净化), enabled=true"
   - "https://raw.githubusercontent.com/Peng-YM/Sub-Store/master/config/QX.snippet, tag=Sub-store(高级订阅管理器), enabled=true"
   - "https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rewrite/PluginHub2QX.snippet, tag=Loon订阅转换, enabled=true"
 
