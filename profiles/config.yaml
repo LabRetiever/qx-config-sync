@@ -247,7 +247,6 @@ rewrite_remote:
   - "https://raw.githubusercontent.com/app2smile/rules/master/module/tieba-qx.conf, tag=贴吧净化@app2smile, update-interval=86400, opt-parser=true, enabled=true"
   - "https://raw.githubusercontent.com/app2smile/rules/master/module/baidumap.sgmodule, tag=百度地图净化@app2smile, update-interval=86400, opt-parser=true, enabled=true"
   - "https://raw.githubusercontent.com/cluck798/ZEEHO/main/modules/zeeho.sgmodule, tag=极核自动签到@cluck798, update-interval=86400, opt-parser=true, enabled=true"
-  - "https://raw.githubusercontent.com/ninjai/apple/main/qxrewrite/Siri_Suggestions_US.qxrewrite, tag=Siri与搜索解锁US@ninjai, update-interval=86400, opt-parser=true, enabled=true"
 
 # ------------------------------------------------------------------------------
 # [其他] 任务与节点
