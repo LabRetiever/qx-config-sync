@@ -40,3 +40,5 @@ HOST-SUFFIX,anthropic.com,AppleAI // Claude / Xcode Intelligence 扩展
 HOST-SUFFIX,claude.ai,AppleAI // Claude AI 服务
 HOST-SUFFIX,claude.com,AppleAI // Claude 官方主域
 HOST-SUFFIX,claudeusercontent.com,AppleAI // Claude Artifacts 预览沙盒与附件渲染
+HOST-SUFFIX,x.ai,AppleAI // xAI / Grok 官方 API 与服务
+HOST-SUFFIX,grok.com,AppleAI // Grok 网页与客户端服务
