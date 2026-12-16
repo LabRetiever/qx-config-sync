@@ -23,13 +23,13 @@
 
 ## 定制内容
 
-- **地区策略组**：仅保留日本、狮城（新加坡）、美国；自动选择与视频节点排除港/台/韩节点。
-- **Apple 分流拆分**：中文 Siri 强制直连（blackmatrix7 Siri 规则表），Apple Intelligence 云端推理（PCC）强制走美国节点（AppleFlow 规则表），其余苹果服务走「苹果服务」组。
-- **AI 合集**：[VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules) 海外 AI 合集，强制走美国节点。
-- **常用服务分流**：X、Meta 走美国节点；Google 走全球加速；Microsoft、Cloudflare、快手直连；TikTok 走美国节点；Telegram 走全局兜底。
-- **去广告**：fmz200 奶思合集（约 730 款 App 开屏净化）+ limbopro 毒奶网页去广告 + 底包单项净化（知乎、微博、小红书、高德、网易云、闲鱼、百度网盘、油管等）。
+- **地区策略组**：仅保留日本、狮城（新加坡）、美国，另有「家宽节点」组按节点名（家宽/住宅/residential/ISP）自动筛选；自动选择与视频节点排除港/台/韩节点。
+- **Apple 分流拆分**：中文 Siri 强制直连、Apple Intelligence 云端推理（PCC）走「Apple智能」组，均用 Kianuni/AppleFlow 规则表；其余苹果服务走「苹果服务」组。
+- **AI 分流**：[VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules) 海外 AI 合集与 ACL4SSR 的 Gemini 表均走「AI服务」组，默认优先家宽节点；Gemini 已与普通 Google 分流拆开，Copilot 归 AI 合集。
+- **常用服务分流**：X、Meta、TikTok 走美国节点；Google 走全球加速；Microsoft、快手走各自策略组；Cloudflare 强制直连（blackmatrix7 表，无替代源而保留）；其余常用服务分流主要用 ACL4SSR 上游表，PayPal 用 dler-io 表；Telegram 走全局兜底。节点详情开启 IP 归属地查询（KOP-XIAO IP_API）。
+- **去广告**：fmz200 奶思合集（约 730 款 App 开屏净化）+ limbopro 毒奶网页去广告 + 底包单项净化（知乎、微博、小红书、高德、闲鱼、百度网盘等）+ 哔哩广告净化 Lite + ZenmoFeiShi 贴吧净化；另有 NSRingo iOS 天气解锁。
 - **订阅管理**：内置 Sub-Store 与 Loon 插件转换（PluginHub），Loon 插件可直接在 QX 中使用。
-- **精简**：移除 Ai-All-In-One、Binance、Google Voice、Safari 超级搜索、豆瓣、BOXJS、哔哩广告净化 Lite；底包免费临时订阅默认关闭（`enabled=false`，保留不删除）。
+- **精简**：移除 Ai-All-In-One、Binance、Google Voice、Safari 超级搜索、豆瓣、BOXJS，以及停更的彩云天气/网易云/油管去广告与极核签到；底包免费临时订阅默认关闭（`enabled=false`，保留不删除）。
 
 ## 仓库结构
 
@@ -55,7 +55,9 @@ qx-config-sync/
 
 - [suversal/qx-config-sync](https://github.com/suversal/qx-config-sync) — 原项目与构建框架
 - [ddgksf2013](https://github.com/ddgksf2013) — 底包配置与单项净化规则
-- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) — 分流规则
+- [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) — 常用服务分流规则
+- [dler-io/Rules](https://github.com/dler-io/Rules) — PayPal 分流规则
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) — Cloudflare 分流规则
 - [VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules) — AI 合集规则
 - [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) — App 开屏去广告
 - [limbopro/Adblock4limbo](https://github.com/limbopro/Adblock4limbo) — 网页去广告
@@ -63,7 +65,9 @@ qx-config-sync/
 - [iab0x00/ProxyRules](https://github.com/iab0x00/ProxyRules) — Loon 插件转换
 - [KOP-XIAO/QuantumultX](https://github.com/KOP-XIAO/QuantumultX) — 资源解析器
 - [Hackl0us/GeoIP2-CN](https://github.com/Hackl0us/GeoIP2-CN) — GeoIP 数据库
-- [Kianuni/AppleFlow](https://github.com/Kianuni/AppleFlow) — Apple PCC 分流
+- [Kianuni/AppleFlow](https://github.com/Kianuni/AppleFlow) — Siri 直连与 Apple Intelligence 分流
+- [NSRingo/WeatherKit](https://github.com/NSRingo/WeatherKit) — iOS 天气解锁
+- [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx) — 贴吧净化
 
 ## Contributors
 
