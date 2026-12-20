@@ -42,7 +42,7 @@ patches:
 
   # 5. 删除底包的 Ai-All-In-One 合集 (改用 blackmatrix7 的 OpenAI / Claude 单项订阅)
   filter_remote:
-    keywords: ["Ai-All-In-One", "Google Voice"]
+    keywords: ["Ai-All-In-One", "Google Voice", "广告终结者"]
 
   # 6. 删除底包的哔哩广告净化 Lite (与奶思合集重复且更新旧)
   rewrite_remote:
@@ -225,6 +225,20 @@ filter_remote:
     source: "blackmatrix7"
     policy: "direct"
     tag: "Cloudflare直连"
+  # 秋风广告规则 (替代底包 AdRules 广告终结者, 太激进误杀电商风控)
+  - name: "AWAvenue"
+    url: "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list"
+    policy: "reject"
+    tag: "秋风广告规则"
+  # 电商直连白名单 (排在秋风前面, 防京东/淘宝/饿了么风控域名被拦拉黑)
+  - name: "JD"
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/JD.list"
+    policy: "direct"
+    tag: "京东直连"
+  - name: "Alibaba"
+    url: "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Alibaba.list"
+    policy: "direct"
+    tag: "阿里直连"
 
 # ------------------------------------------------------------------------------
 # [修改] 重写 (Rewrite)
