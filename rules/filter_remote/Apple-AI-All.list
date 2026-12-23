@@ -3,15 +3,19 @@
 
 HOST,gspe1-ssl.ls.apple.com,AppleAI // Apple 智能区域与定位准入校验（iOS 27.2+ 严禁开启 MitM）
 HOST,api-siri-prod.apple.com,AppleAI // iOS 27+ 在线 Siri AI 云端推理与编排接口
+HOST-SUFFIX,smp-device-content.apple.com,AppleAI // 设备资格与扩展内容策略配置
 HOST-SUFFIX,issuer.apple.com,AppleAI // PCC 盲签名令牌签发（inference / waitlist，严禁直连泄漏 CN IP）
 HOST-SUFFIX,ropes.apple.com,AppleAI // PCC ROPES 隐私推理传输网关
 HOST,mask-api.icloud.com,AppleAI // PCC / 专用代理匿名令牌签发
+HOST,mask-api.fe2.apple-dns.net,AppleAI // PCC 匿名令牌签发 DNS 备用域
 HOST,mask.icloud.com,AppleAI // PCC OHTTP 盲化网关
 HOST,mask-h2.icloud.com,AppleAI // PCC OHTTP HTTP/2 回退网关
 HOST,ss-cleanup-proxy-prod.us-east-1m.app.apple.com,AppleAI // 相册高质量消除云端推理专用节点
 HOST-SUFFIX,app.apple.com,AppleAI // 相册高质量消除与生成式云端服务接口
 HOST-SUFFIX,apple-relay.apple.com,AppleAI // Apple 智能 PCC 隐私云计算中继（请勿拦截 UDP 443 / QUIC）
+HOST,apple-relay.mask.apple-dns.net,AppleAI // PCC 隐私云计算中继 DNS 备用域
 HOST-SUFFIX,apple-relay.cloudflare.com,AppleAI // PCC Cloudflare OHTTP 中继
+HOST,apple-carry-relay.cloudflare.com,AppleAI // PCC Cloudflare 备用中继节点
 HOST-SUFFIX,apple-relay.fastly-edge.com,AppleAI // PCC Fastly OHTTP 中继
 HOST-SUFFIX,apple-relay.akamaized.net,AppleAI // PCC Akamai OHTTP 中继
 HOST-SUFFIX,cp4.cloudflare.com,AppleAI // Apple 隐私中继辅助端点
