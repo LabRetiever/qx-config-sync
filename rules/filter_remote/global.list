@@ -5,6 +5,9 @@
 # 302.AI / Core
 HOST-SUFFIX,302.ai,global
 
+# Agent Client Protocol / Core
+HOST-SUFFIX,agentclientprotocol.com,global
+
 # Adobe Firefly / Core
 HOST-SUFFIX,firefly.adobe.com,global
 HOST-SUFFIX,firefly.adobe.io,global
@@ -12,6 +15,9 @@ HOST-SUFFIX,firefly.adobe.io,global
 # AIHubMix / Core
 HOST,api.inferera.com,global
 HOST-SUFFIX,aihubmix.com,global
+
+# AIVA / Core
+HOST-SUFFIX,aiva.ai,global
 
 # Amazon Q Developer / Core
 HOST,aws-language-servers.us-east-1.amazonaws.com,global
@@ -90,6 +96,22 @@ HOST-SUFFIX,artificialanalysis.ai,global
 # Augment Code / Core
 HOST-SUFFIX,augmentcode.com,global
 
+# Azure Speech / Studio
+HOST,speech.azure.us,global
+HOST,speech.microsoft.com,global
+
+# Azure Speech / Speech Synthesis
+HOST-SUFFIX,customvoice.api.speech.microsoft.com,global
+HOST-SUFFIX,tts.speech.azure.us,global
+HOST-SUFFIX,tts.speech.microsoft.com,global
+HOST-SUFFIX,voice.speech.microsoft.com,global
+
+# Beatoven.ai / Core
+HOST-SUFFIX,beatoven.ai,global
+
+# Beatoven.ai / Sound Effects
+HOST,prompt-to-audio.lovable.app,global
+
 # Black Forest Labs / Core
 HOST-SUFFIX,bfl.ai,global
 
@@ -155,7 +177,9 @@ HOST-SUFFIX,cohere.com,global
 
 # ComfyUI / Core
 HOST-SUFFIX,comfy.org,global
+HOST-SUFFIX,comfyci.org,global
 HOST-SUFFIX,comfyregistry.org,global
+HOST-SUFFIX,oystermercury.top,global
 
 # Command Code / Core
 HOST-SUFFIX,commandcode.ai,global
@@ -273,6 +297,9 @@ HOST-SUFFIX,elevenlabs.com,global
 HOST-SUFFIX,elevenlabs.io,global
 HOST-SUFFIX,elevenlabsusercontent.com,global
 
+# ElevenLabs / ElevenMusic
+HOST-SUFFIX,elevenmusic.io,global
+
 # Factory / Core
 HOST-SUFFIX,factory.ai,global
 
@@ -363,6 +390,24 @@ HOST-SUFFIX,stitch.withgoogle.com,global
 # Google Flow / Core
 HOST,labs.google,global
 
+# Google Flow Music / Core
+HOST-SUFFIX,flowmusic.app,global
+HOST-SUFFIX,producer.ai,global
+HOST-SUFFIX,riffusion.com,global
+
+# Google Cloud Text-to-Speech / Core
+HOST,asia-northeast1-texttospeech.googleapis.com,global
+HOST,asia-southeast1-texttospeech.googleapis.com,global
+HOST,content-texttospeech.googleapis.com,global
+HOST,content-texttospeech.mtls.googleapis.com,global
+HOST,eu-texttospeech.googleapis.com,global
+HOST,europe-west2-texttospeech.googleapis.com,global
+HOST,northamerica-northeast1-texttospeech.googleapis.com,global
+HOST,texttospeech.googleapis.com,global
+HOST,texttospeech.mtls.googleapis.com,global
+HOST,us-central1-texttospeech.googleapis.com,global
+HOST,us-texttospeech.googleapis.com,global
+
 # Grammarly / Core
 HOST-SUFFIX,grammarly.com,global
 
@@ -374,6 +419,10 @@ HOST-SUFFIX,h2o.ai,global
 
 # Hailuo AI / Core
 HOST-SUFFIX,hailuoai.video,global
+
+# HappyHorse / Core
+HOST-SUFFIX,happyhorse.com,global
+HOST-SUFFIX,happywan.com,global
 
 # Hermes Agent / Core
 HOST-SUFFIX,hermes-agent.nousresearch.com,global
@@ -441,6 +490,12 @@ HOST-SUFFIX,lmarena.ai,global
 # LM Studio / Core
 HOST-SUFFIX,lmstudio.ai,global
 
+# Loudly / Core
+HOST-SUFFIX,loudly.com,global
+
+# LoudMe / Core
+HOST-SUFFIX,loudme.ai,global
+
 # Lovable / Core
 HOST-SUFFIX,lovable.dev,global
 
@@ -454,6 +509,10 @@ HOST-SUFFIX,ltx.studio,global
 # Luma AI / Core
 HOST-SUFFIX,cdn-luma.com,global
 HOST-SUFFIX,lumalabs.ai,global
+
+# Magnific / Core
+HOST-SUFFIX,magnific.ai,global
+HOST-SUFFIX,magnific.com,global
 
 # Manus / Core
 HOST-SUFFIX,manus.im,global
@@ -480,11 +539,24 @@ HOST-SUFFIX,midjourney.com,global
 # Mistral AI / Core
 HOST-SUFFIX,mistral.ai,global
 
+# Mureka / Core
+HOST-SUFFIX,mureka.ai,global
+
 # Murf AI / Core
 HOST-SUFFIX,murf.ai,global
 
+# MusicGPT / Core
+HOST-SUFFIX,musicgpt.com,global
+
 # Noiz AI / Core
 HOST-SUFFIX,noiz.ai,global
+
+# NoteGPT / Core
+HOST-SUFFIX,notegpt.io,global
+HOST-SUFFIX,notegpt.jp,global
+
+# NovelAI / Core
+HOST-SUFFIX,novelai.net,global
 
 # Novita AI / Core
 HOST-SUFFIX,novita.ai,global
@@ -561,6 +633,8 @@ HOST-SUFFIX,turn.livekit.cloud,global
 HOST-SUFFIX,openart.ai,global
 
 # OpenClaw / Core
+HOST,clawhub.com,global
+HOST,www.clawhub.com,global
 HOST-SUFFIX,clawhub.ai,global
 HOST-SUFFIX,openclaw.ai,global
 
@@ -591,6 +665,9 @@ HOST-SUFFIX,pika.art,global
 
 # PixVerse / Core
 HOST-SUFFIX,pixverse.ai,global
+
+# Plannotator / Core
+HOST-SUFFIX,plannotator.ai,global
 
 # Poe / Core
 HOST-SUFFIX,poe.com,global
@@ -629,8 +706,14 @@ HOST,runway-static-assets.s3.amazonaws.com,global
 HOST-SUFFIX,seaart.ai,global
 HOST-SUFFIX,seaart.me,global
 
+# Sider / Core
+HOST-SUFFIX,sider.ai,global
+
 # SkyReels / Core
 HOST-SUFFIX,skyreels.ai,global
+
+# SOUNDRAW / Core
+HOST-SUFFIX,soundraw.io,global
 
 # Sourcegraph / Core
 HOST-SUFFIX,ampcode.com,global
@@ -647,6 +730,7 @@ HOST,us-central1-speechifymobile.cloudfunctions.net,global
 
 # Stability AI / Core
 HOST-SUFFIX,stability.ai,global
+HOST-SUFFIX,stableaudio.com,global
 
 # Suno / Core
 HOST-SUFFIX,suno.ai,global
@@ -654,6 +738,9 @@ HOST-SUFFIX,suno.com,global
 
 # Synthesia / Core
 HOST-SUFFIX,synthesia.io,global
+
+# SYNTX / Core
+HOST-SUFFIX,syntx.ai,global
 
 # Tabnine / Core
 HOST-SUFFIX,tabnine.com,global
@@ -671,8 +758,22 @@ HOST,aigc.s3.amazonaws.com,global
 HOST-SUFFIX,topview.ai,global
 HOST-SUFFIX,topviewai.app,global
 
+# Treblo / Core
+HOST-SUFFIX,sonauto.ai,global
+HOST-SUFFIX,treblo.com,global
+
+# Tripo / Core
+HOST-SUFFIX,tripo3d.ai,global
+
+# Tunee / Core
+HOST-SUFFIX,tunee.ai,global
+HOST-SUFFIX,tunee.net,global
+
 # Typecast / Core
 HOST-SUFFIX,typecast.ai,global
+
+# TypeSafe / Core
+HOST-SUFFIX,typesafe.ai,global
 
 # Udio / Core
 HOST-SUFFIX,udio.com,global
@@ -731,19 +832,8 @@ HOST-SUFFIX,youmind.site,global
 HOST-SUFFIX,zed.dev,global
 
 # Discovered (global) / AI services
-HOST-SUFFIX,agentclientprotocol.com,global
-HOST-SUFFIX,comfyci.org,global
 HOST-SUFFIX,dreamgen.com,global
-HOST-SUFFIX,magnific.com,global
 HOST-SUFFIX,mozilla.ai,global
-HOST-SUFFIX,notegpt.io,global
-HOST-SUFFIX,novelai.net,global
-HOST-SUFFIX,oystermercury.top,global
-HOST-SUFFIX,plannotator.ai,global
-HOST-SUFFIX,sider.ai,global
 HOST-SUFFIX,spicywriter.com,global
-HOST-SUFFIX,syntx.ai,global
 HOST-SUFFIX,talkai.info,global
-HOST-SUFFIX,tripo3d.ai,global
-HOST-SUFFIX,typesafe.ai,global
 HOST-SUFFIX,undetectable.ai,global
