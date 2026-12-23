@@ -34,7 +34,7 @@ patches:
 
   # 3. 排除不需要的本地分流 (慎用)
   filter_local:
-     keywords: ["github"]
+     keywords: ["github", "guzzoni.apple.com", "smoot.apple.com"]
 
   # 4. 清除底包自带的免费临时订阅 (下面 server_remote 里以 enabled=false 保留, 不删除)
   server_remote:
