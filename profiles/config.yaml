@@ -110,7 +110,7 @@ policy:
   - "static=TikTok, 美国节点, 日本节点, 狮城节点, 手动选择, img-url=https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/TikTok.png"
   - "static=兜底分流, 自动选择, 家宽节点, 全球加速, direct, 日本节点, 狮城节点, 美国节点, proxy, 手动选择, img-url=https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/Final.png"
   - "static=手动选择, server-tag-regex=.*, img-url=https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/Available.png"
-  - "static=美国节点, server-tag-regex=(?=.*(美|US|(?i)States|American))^((?!(港|台|日|韩|新)).)*$,img-url=https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/US.png"
+  - "url-latency-benchmark=美国节点, server-tag-regex=(?=.*(美|US|(?i)States|American))^((?!(港|台|日|韩|新)).)*$, check-interval=900, tolerance=20, img-url=https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/US.png"
   - "static=视频节点, server-tag-regex=^((?!(港|台|韩|HK|TW|KR|(?i)Hong|(?i)Taiwan|(?i)Korea)).)*$, img-url=https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/StreamingSE.png"
 
   #默认设置15分钟测速一次，可自行修改check-interval=后面的数值（单位：秒），tolerance=后面的数值不建议修改
