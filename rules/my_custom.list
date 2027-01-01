@@ -1,3 +1,5 @@
+# 云闪付直连白名单: 活动入口走 ads.95516.com, 需放行
+host-suffix,95516.com,direct
 # 自定义分流 神龙
 host-suffix,sub.wxhby.com,美国节点
 host-suffix,shenlong.wiki,美国节点
